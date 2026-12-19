@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797406739280,
+      "tag": "0000_team_c",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797407374889,
+      "tag": "0001_organiser_and_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797665610568,
+      "tag": "0002_drop_chatgpt_organiser",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797665610948,
+      "tag": "0003_admin_login_attempts",
+      "breakpoints": true
+    }
+  ]
+}

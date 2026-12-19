@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules/
+.pnpm-store/
+
+# Build output and framework state
+/dist/
+/.next/
+/.vinext/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local Wrangler state (local D1 database)
+/.wrangler/
+
+# Secrets and local environment
+.env*
+.dev.vars*
+!.dev.vars.example
+*.pem
+
+# Exports that contain personal data
+*.xlsx
+backups/
+
+# Logs and OS metadata
+*.log
+.DS_Store

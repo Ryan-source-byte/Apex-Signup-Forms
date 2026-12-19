@@ -1,0 +1,2 @@
+# Local development only. Copy to .dev.vars and choose your own password.
+ADMIN_PASSWORD=change-me-to-a-long-password

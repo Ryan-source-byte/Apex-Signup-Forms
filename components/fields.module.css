@@ -1,0 +1,58 @@
+.avail, .questions, .summary { min-width:0; text-align:left; font-size:14px; line-height:1.5; overflow-wrap:anywhere; font-variant-numeric:tabular-nums; }
+.avail h3 { margin:0; font-size:17px; letter-spacing:-.015em; font-weight:650; }
+.avail .head { display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap; align-items:center; }
+.head b { font-size:14px; font-weight:600; }
+.avail .unavailable { display:flex; align-items:center; gap:9px; font-size:13px; min-height:44px; cursor:pointer; }
+.unavailable input { accent-color:var(--ink); height:16px; width:16px; margin:0; flex:none; }
+.avail .days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:5px; text-align:center; }
+.days > span { padding-block:1px 3px; font-size:12px; color:#645c50; }
+.avail .days button { position:relative; border:1px solid #d8cbb6; min-height:46px; color:var(--ink); border-radius:6px; background:#fffbf3; font-size:16px; line-height:1.1; font-weight:540; padding:0; }
+.days small { display:block; font-size:11px; color:var(--red); font-weight:600; margin-bottom:1px; }
+.avail .days [aria-pressed=true], .sites button[aria-pressed=true] { background:var(--ink); color:white; border-color:var(--ink); }
+.days [aria-pressed=true] small { color:#ffe6ca; }
+.days [data-custom=true]::after { content:""; position:absolute; width:5px; height:5px; top:5px; right:5px; border-radius:50%; background:#ffbf8e; }
+.avail .links { display:flex; flex-wrap:wrap; gap:4px 20px; margin:4px 0 19px; }
+.avail .links button { padding:0; min-height:40px; font-size:13px; background:none; border:0; text-decoration:underline; text-underline-offset:4px; }
+.avail .links button:last-child { margin-left:auto; }
+.links button:disabled { opacity:.45; }
+.avail .muted, .avail .warn, .caption { margin:4px 0 10px; color:#645c50; font-size:13px; }
+.avail .warn { color:#9a211e; }
+.slot .clock { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) auto; align-items:end; gap:10px; font-size:13px; margin-bottom:14px; }
+.clock strong { align-self:end; margin-bottom:11px; font-weight:550; }
+.clock label { min-width:0; }
+.clock label input, .questions :is(input,select,textarea) { appearance:none; display:block; min-width:0; width:100%; min-height:44px; margin-top:4px; padding:9px 11px; background:#fffbf3; border:1px solid #cec2ad; border-radius:5px; font-size:16px; }
+.questions select { appearance:auto; }
+.questions textarea { resize:vertical; }
+.sites { display:flex; flex-wrap:wrap; gap:7px; }
+.sites button[type=button] { background:#fffbf3; color:var(--ink); border:1px solid #cec2ad; border-radius:6px; min-height:40px; padding:7px 12px; font-size:14px; display:inline-flex; gap:6px; align-items:center; max-width:100%; text-align:left; overflow-wrap:anywhere; }
+.sites button[type=button][aria-pressed=true] { color:white; background:var(--ink); border-color:var(--ink); }
+.sites svg { flex-shrink:0; }
+.avail .exceptions { margin-top:25px; }
+.avail .exceptions summary { cursor:pointer; min-height:40px; font-weight:620; font-size:16px; padding-bottom:10px; }
+.each { border-top:1px solid var(--line); }
+.avail button.toggleDay { width:100%; border:none; display:grid; grid-template-columns:32% minmax(0,1fr) 16px; align-items:center; text-align:left; padding:12px 0; gap:7px; font-size:14px; background:transparent; }
+.toggleDay[aria-expanded=true] svg { transform:rotate(180deg); }
+.toggleDay small, .toggleDay em, .summary small { display:block; font-size:12px; font-style:normal; color:#645c50; }
+.toggleDay em { color:var(--red); }
+.dayEditor { padding:12px; border-radius:7px; background:#f6ecda; }
+.dayEditor .links { margin:6px 0 0; }
+.questions { display:grid; margin:18px 0; gap:17px; grid-template-columns:minmax(0,1fr); }
+.questions fieldset { margin:0; padding:0; border:0; min-width:0; }
+.questions legend { font-weight:550; padding:0; margin-bottom:4px; max-width:100%; white-space:pre-wrap; }
+.questions legend small { margin-left:8px; color:#645c50; font-weight:400; }
+.questions sup { color:var(--red); }
+.summary { border-top:1px dashed #cdbfa9; padding:12px 0; margin-top:6px; }
+.summary strong { display:block; margin-bottom:10px; }
+.summary > div { display:grid; grid-template-columns:32% minmax(0,1fr); gap:8px; margin:8px 0; white-space:pre-wrap; }
+.summary > div > span { font-size:13px; color:#61594f; }
+@media (max-width:480px) {
+  .avail .days { gap:4px; }
+  .slot .clock { gap:7px; }
+  .clock label input { padding-inline:5px; }
+  .avail .links { gap:3px 12px; }
+  .sites button[type=button] { min-height:44px; }
+}
+@media (hover:hover) {
+  .avail .days button:hover, .sites button:hover { outline:1px solid #857663; }
+  .toggleDay:hover { color:var(--red); }
+}
